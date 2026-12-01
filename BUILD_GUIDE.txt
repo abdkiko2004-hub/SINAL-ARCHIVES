@@ -1,0 +1,40 @@
+SINAL ARCHIVES — Android build package
+
+What is included
+- App.js: starter app source with FR/AR interface
+- package.json: Expo / React Native dependencies
+- app.json: Android application identity and Expo plugins
+- eas.json: EAS build profiles, including an APK preview profile
+- README.txt: feature and security limitations
+
+Important truth
+This is a build-ready starter package, NOT a completed or audited production app,
+and NOT an APK. It must be installed, built, and tested before real use.
+
+Included in the starter
+- Local SQLite tables for dossiers, movements, and operation logs
+- Add, edit, delete, search, inventory
+- Basic classification/search fields
+- Entry/exit movement recording
+- Retention-year indicator and manual disposal status tracking
+- PIN gate using SecureStore
+- JSON backup export
+- French / Arabic labels
+
+Not yet production-complete
+- Database encryption at rest is not configured.
+- Exported JSON backup is not encrypted.
+- PIN rate limiting, recovery flow, roles/permissions, and security audit are not implemented.
+- Destruction approval must be verified and authorized outside the app; status buttons are only record-keeping.
+- No restore workflow, PDF/Excel reports, biometric login, or tested migration system yet.
+- Do not enter confidential SINAL records. Use fictitious test records only.
+
+Build outline
+1. Install dependencies using Expo's supported workflow.
+2. Test on Android.
+3. Fix issues found during testing.
+4. Configure EAS credentials and build an APK using the preview profile.
+5. Install and test the APK on the target phone.
+
+The EAS build requires an Expo account and may require accepting current service terms.
+A successful cloud build is not a security certification.
